@@ -1,0 +1,17 @@
+{
+    "time": "20251110_022757_109",
+    "label": "warning_corrsion",
+    "confidence": 0.6233600378036499,
+    "pose": {
+        "x": null,
+        "y": null,
+        "z": null
+    },
+    "image_path": "/workspaces/yolo_detect_return/warning_corrsion_20251110_022757_109.jpg",
+    "bbox": {
+        "x1": 5,
+        "y1": 3,
+        "x2": 636,
+        "y2": 480
+    }
+}

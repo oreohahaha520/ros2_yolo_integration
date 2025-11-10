@@ -1,0 +1,17 @@
+{
+    "time": "20251110_023333_619",
+    "label": "dangerous_fire",
+    "confidence": 0.5925132036209106,
+    "pose": {
+        "x": null,
+        "y": null,
+        "z": null
+    },
+    "image_path": "/workspaces/yolo_detect_return/dangerous_fire_20251110_023333_619.jpg",
+    "bbox": {
+        "x1": 206,
+        "y1": 427,
+        "x2": 234,
+        "y2": 456
+    }
+}

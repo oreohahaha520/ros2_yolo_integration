@@ -1,0 +1,17 @@
+{
+    "time": "20251110_024815_029",
+    "label": "warning_smoker",
+    "confidence": 0.5029062032699585,
+    "pose": {
+        "x": null,
+        "y": null,
+        "z": null
+    },
+    "image_path": "/workspaces/yolo_detect_return/warning_smoker_20251110_024815_029.jpg",
+    "bbox": {
+        "x1": 312,
+        "y1": 190,
+        "x2": 503,
+        "y2": 284
+    }
+}

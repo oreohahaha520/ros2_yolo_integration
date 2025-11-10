@@ -1,0 +1,17 @@
+{
+    "time": "20251110_023934_209",
+    "label": "dangerous_obstacles",
+    "confidence": 0.5827287435531616,
+    "pose": {
+        "x": null,
+        "y": null,
+        "z": null
+    },
+    "image_path": "/workspaces/yolo_detect_return/dangerous_obstacles_20251110_023934_209.jpg",
+    "bbox": {
+        "x1": 418,
+        "y1": 389,
+        "x2": 533,
+        "y2": 473
+    }
+}

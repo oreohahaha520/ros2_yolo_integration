@@ -1,0 +1,17 @@
+{
+    "time": "20251110_022112_187",
+    "label": "dangerous_fall",
+    "confidence": 0.5021991729736328,
+    "pose": {
+        "x": null,
+        "y": null,
+        "z": null
+    },
+    "image_path": "/workspaces/yolo_detect_return/dangerous_fall_20251110_022112_187.jpg",
+    "bbox": {
+        "x1": 71,
+        "y1": 203,
+        "x2": 464,
+        "y2": 307
+    }
+}

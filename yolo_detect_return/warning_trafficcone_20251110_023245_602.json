@@ -1,0 +1,17 @@
+{
+    "time": "20251110_023245_602",
+    "label": "warning_trafficcone",
+    "confidence": 0.517850935459137,
+    "pose": {
+        "x": null,
+        "y": null,
+        "z": null
+    },
+    "image_path": "/workspaces/yolo_detect_return/warning_trafficcone_20251110_023245_602.jpg",
+    "bbox": {
+        "x1": 283,
+        "y1": 179,
+        "x2": 317,
+        "y2": 213
+    }
+}
