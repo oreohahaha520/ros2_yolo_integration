@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  yolo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: yolo-email:jetpack6        
+    volumes:
+      - ./:/workspace                 # 把整個 ros2_yolo_integration 掛到 /workspace
+    env_file:
+      - .env
+    network_mode: host                # 跟主機、其他 host-mode ROS2 節點互通
+    tty: true                         # 讓你互動式操作
+    stdin_open: true
+    command: bash                     # 啟動後只開 bash，其它Dockerfile已經定義了
+
+  email:
+    image: yolo-email:jetpack6        
+    volumes:
+      - ./:/workspace
+    env_file:
+      - .env
+    network_mode: host
+    tty: true
+    stdin_open: true
+    command: bash                     # 一樣只開 bash

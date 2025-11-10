@@ -1,0 +1,11 @@
+# node setting
+# conf : confidence threshold / obb = (custom_name) object bbox
+
+yolo:
+  conf: 0.5
+  # obb_model: "balldetect-11s.pt"
+  obb_model: "all-of-damage-and-warning-finetune_v2_best.pt"
+  # seg_model: "segmentation_hw.pt"
+
+image:
+  use_compressed: false

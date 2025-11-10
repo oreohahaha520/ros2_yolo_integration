@@ -1,0 +1,9 @@
+auto_email_server:
+  ros__parameters:
+    smtp.server: "smtp.gmail.com"
+    smtp.port: 587
+    smtp.use_ssl: false
+    smtp.username: "yourname@gmail.com"
+    smtp.password: ""        # leave empty and export SMTP_PASSWORD env var instead
+    smtp.from: "yourname@gmail.com"
+    smtp.timeout: 20.0
